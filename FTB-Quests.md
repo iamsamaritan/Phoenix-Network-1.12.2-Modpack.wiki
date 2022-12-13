@@ -2,14 +2,14 @@
 
 
 ## Getting started
-	### Ultimine
-	### Prefab
+### Ultimine
+### Prefab
 
 
 
 ## Minecolinies
-	### Town hall
-	### builder
+### Town hall
+### builder
 	
 
 
